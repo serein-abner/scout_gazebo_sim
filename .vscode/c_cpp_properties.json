@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/sigu/robot_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/fdilink_ahrs/fdilink_ahrs/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/LIO-SAM/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/realsense_ros_gazebo/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/velodyne_simulator/velodyne_gazebo_plugins/include/**",
+        "/usr/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/mrg_lom_v1/include/**",
+        "/home/sigu/robot_ws/src/robot_gazebo/mrg_lom/mrg_lom_v1/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
